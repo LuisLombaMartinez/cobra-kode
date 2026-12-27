@@ -1,0 +1,11 @@
+[versions]
+archunit = "1.5.1"
+assertj = "3.27.7"
+jackson = "3.3.1"
+junit = "6.1.3"
+
+[libraries]
+archunit = { module = "com.tngtech.archunit:archunit-junit5", version.ref = "archunit" }
+jackson-databind = { module = "tools.jackson.core:jackson-databind", version.ref = "jackson" }
+assertj = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
