@@ -1,0 +1,365 @@
+Tick 0 (seed 2)
++------------+
+|............|
+|............|
+|.aaA....Ccc.|
+|............|
+|....*.......|
+|.ddD....Bbb.|
+|............|
+|............|
++------------+
+A random   length 3
+B bfs      length 3
+C dijkstra length 3
+D astar    length 3
+
+Tick 1
++------------+
+|............|
+|............|
+|..aaA..Ccc..|
+|............|
+|...D*...B...|
+|..dd....bb..|
+|............|
+|............|
++------------+
+A random   length 3, time 8, memory 3
+B bfs      length 3, time 245, memory 90
+C dijkstra length 3, time 400, memory 87
+D astar    length 3, time 46, memory 18
+> C ran out of thinking budget and continues straight
+
+Tick 2
++------------+
+|............|
+|............|
+|...aaACcc...|
+|............|
+|...dD..Bb...|
+|..dd...*b...|
+|............|
+|............|
++------------+
+A random   length 3, time 8, memory 3
+B bfs      length 3, time 169, memory 69
+C dijkstra length 3, time 400, memory 98
+D astar    length 4, time 26, memory 10
+> C ran out of thinking budget and continues straight
+> D eats an apple
+
+Tick 3
++------------+
+|............|
+|............|
+|....aacc....|
+|.....AC.....|
+|...ddD.bb...|
+|...d...Bb...|
+|.........*..|
+|............|
++------------+
+A random   length 3, time 7, memory 2
+B bfs      length 4, time 13, memory 7
+C dijkstra length 3, time 311, memory 76
+D astar    length 4, time 79, memory 28
+> B eats an apple
+
+Tick 4
++------------+
+|............|
+|............|
+|.....ax.....|
+|....Aax.....|
+|...xxxxbb...|
+|.......b....|
+|.......B.*..|
+|............|
++------------+
+A random   length 3, time 5, memory 1
+B bfs      length 4, time 48, memory 23
+C dijkstra length 3, time 400, memory 92, KO
+D astar    length 4, time 104, memory 29, KO
+> C ran out of thinking budget and continues straight
+> C is KO'd: head to head
+> D is KO'd: head to head
+
+Tick 5
++------------+
+|............|
+|............|
+|....A.......|
+|....aa......|
+|.......b....|
+|.......b....|
+|.......bB*..|
+|............|
++------------+
+A random   length 3, time 6, memory 2
+B bfs      length 4, time 27, memory 15
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 6
++------------+
+|............|
+|........*...|
+|....aA......|
+|....a.......|
+|.......b....|
+|.......b....|
+|.......bbB..|
+|............|
++------------+
+A random   length 3, time 8, memory 3
+B bfs      length 5, time 11, memory 6
+C dijkstra length 3, KO
+D astar    length 4, KO
+> B eats an apple
+
+Tick 7
++------------+
+|............|
+|........*...|
+|....aaA.....|
+|............|
+|............|
+|.......b.B..|
+|.......bbb..|
+|............|
++------------+
+A random   length 3, time 8, memory 3
+B bfs      length 5, time 221, memory 83
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 8
++------------+
+|............|
+|........*...|
+|.....aaA....|
+|............|
+|.........B..|
+|.........b..|
+|.......bbb..|
+|............|
++------------+
+A random   length 3, time 8, memory 3
+B bfs      length 5, time 176, memory 69
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 9
++------------+
+|............|
+|.......A*...|
+|......aa....|
+|.........B..|
+|.........b..|
+|.........b..|
+|........bb..|
+|............|
++------------+
+A random   length 3, time 7, memory 3
+B bfs      length 5, time 134, memory 58
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 10
++------------+
+|.......A....|
+|.......a*...|
+|.......a.B..|
+|.........b..|
+|.........b..|
+|.........b..|
+|.........b..|
+|............|
++------------+
+A random   length 3, time 7, memory 3
+B bfs      length 5, time 69, memory 36
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 11
++------------+
+|.......aA...|
+|.......a*B..|
+|.........b..|
+|.........b..|
+|.........b..|
+|.........b..|
+|............|
+|............|
++------------+
+A random   length 3, time 6, memory 2
+B bfs      length 5, time 32, memory 18
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 12
++------------+
+|.......aaA..|
+|.*......Bb..|
+|.........b..|
+|.........b..|
+|.........b..|
+|.........b..|
+|............|
+|............|
++------------+
+A random   length 3, time 6, memory 2
+B bfs      length 6, time 17, memory 10
+C dijkstra length 3, KO
+D astar    length 4, KO
+> B eats an apple
+
+Tick 13
++------------+
+|........aaA.|
+|.*.....Bbb..|
+|.........b..|
+|.........b..|
+|.........b..|
+|............|
+|............|
+|............|
++------------+
+A random   length 3, time 5, memory 1
+B bfs      length 6, time 311, memory 106
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 14
++------------+
+|.........aa.|
+|.*....BbbbA.|
+|.........b..|
+|.........b..|
+|............|
+|............|
+|............|
+|............|
++------------+
+A random   length 3, time 7, memory 2
+B bfs      length 6, time 284, memory 98
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 15
++------------+
+|..........a.|
+|.*...BbbbbaA|
+|.........b..|
+|............|
+|............|
+|............|
+|............|
+|............|
++------------+
+A random   length 3, time 6, memory 2
+B bfs      length 6, time 249, memory 88
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 16
++------------+
+|...........A|
+|.*..Bbbbbbaa|
+|............|
+|............|
+|............|
+|............|
+|............|
+|............|
++------------+
+A random   length 3, time 6, memory 2
+B bfs      length 6, time 183, memory 71
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 17
++------------+
+|..........Aa|
+|.*.Bbbbbb..a|
+|............|
+|............|
+|............|
+|............|
+|............|
+|............|
++------------+
+A random   length 3, time 5, memory 1
+B bfs      length 6, time 109, memory 46
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 18
++------------+
+|..........aa|
+|.*Bbbbbb..A.|
+|............|
+|............|
+|............|
+|............|
+|............|
+|............|
++------------+
+A random   length 3, time 6, memory 2
+B bfs      length 6, time 52, memory 26
+C dijkstra length 3, KO
+D astar    length 4, KO
+
+Tick 19
++------------+
+|..........a.|
+|.Bbbbbbb..aA|
+|............|
+|............|
+|............|
+|.......*....|
+|............|
+|............|
++------------+
+A random   length 3, time 7, memory 3
+B bfs      length 7, time 17, memory 10
+C dijkstra length 3, KO
+D astar    length 4, KO
+> B eats an apple
+
+Tick 20
++------------+
+|...........A|
+|Bbbbbbb...aa|
+|............|
+|............|
+|............|
+|.......*....|
+|............|
+|............|
++------------+
+A random   length 3, time 6, memory 2
+B bfs      length 7, time 400, memory 137
+C dijkstra length 3, KO
+D astar    length 4, KO
+> B ran out of thinking budget and continues straight
+
+Tick 21
++------------+
+|..........Aa|
+|xxxxxx.....a|
+|............|
+|............|
+|............|
+|.......*....|
+|............|
+|............|
++------------+
+A random   length 3, time 5, memory 1
+B bfs      length 7, time 400, memory 138, KO
+C dijkstra length 3, KO
+D astar    length 4, KO
+> B ran out of thinking budget and continues straight
+> B is KO'd: wall collision
+> A (random) wins
